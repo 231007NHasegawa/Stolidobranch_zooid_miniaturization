@@ -1,0 +1,34 @@
+# Python cache and virtual environments
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# R temporary files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+
+# Analysis outputs
+/results_five_traits*/
+/Binary_trait_ASR/results_five_traits*/
+/Joint_and_marginal_ASR/output/
+/Syncarpa_sensitivity/results_syncarpa_ml_sensitivity/
+/Body_zooid_length/length_pipeline_output*/
+
+# MCMC logs and posterior samples
+*.Log.txt
+*.log
+*.npz
+SizeModels.bin
+
+# External BayesTraits executables
+BayesTraitsV4
+BayesTraitsV4.exe

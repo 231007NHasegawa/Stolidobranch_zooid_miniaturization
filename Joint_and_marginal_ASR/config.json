@@ -1,0 +1,10 @@
+{
+  "description": "Binary-trait coding configuration. Replace trait identifiers and state codes for another dataset.",
+  "traits": {
+    "coloniality": {"states": ["S", "C"]},
+    "common_cloacal": {"states": ["S", "C"]},
+    "peribranchial": {"states": ["S", "P"]},
+    "vascular": {"states": ["S", "V"]},
+    "vasal": {"states": ["S", "V"]}
+  }
+}

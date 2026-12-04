@@ -1,0 +1,43 @@
+﻿Order,Family,Species,Coloniality,Length (mm),ln(length),Source of length
+Aplousobranchia,Clavelinidae,Clavelina lepadiformis,colonial,30,3.4011974,present study
+,Polyclinidae,Aplidium pliciferum,colonial,20,2.9957323,present study
+,Pseudodistomidae,Pseudodistoma antinboja,colonial,10,2.3025851,present study
+Phlebobranchia,Ascidiidae,Phallusia fumigata,solitary,40,3.6888795,Julin and Robert (1913)
+,,Phallusia mammillata,solitary,140,4.9416424,Millar (1970)
+,Cionidae,Ciona robusta,solitary,100,4.6051702,Hoshino and Tokioka (1967)
+,,Ciona savignyi,solitary,43,3.7612001,Nishikawa (1991)
+Stolidobranchia,Molgulidae,Molgula occidentalis,solitary,65,4.1743873,Van Name (1945)
+,,Molgula oculata,solitary,80,4.3820266,Monniot (1969)
+,Pyuridae,Halocynthia aurantium,solitary,120,4.7874917,Nishikawa (1991)
+,,Halocynthia roretzi,solitary,150,5.0106353,Nishikawa (1991)
+,,Herdmania momus,solitary,67,4.2046926,"Nishikawa (1991, 2002)"
+,,Microcosmus sabatieri,solitary,220,5.3936275,Monniot (1962)
+,,Microcosmus sp.,solitary,60,4.0943446,present study
+,,Pyura dura,solitary,60,4.0943446,Heller (1877)
+,,Pyura mirabilis,solitary,60,4.0943446,Nishikawa (1991)
+,Styelidae,Asterocarpa humilis,solitary,40,3.6888795,Bishop et al. (2013)
+,,Botrylloides diegensis,colonial,2.5,0.9162907,Van Name (1945)
+,,Botrylloides violaceus,colonial,3,1.0986123,Saito and Okuyama (2003)
+,,Botrylloides sp.,colonial,3,1.0986123,this study
+,,Botryllus schlosseri,colonial,2.8,1.0296194,Saito and Okuyama (2003)
+,,Cnemidocarpa clara,solitary,26,3.2580965,Nishikawa (1991)
+,,Cnemidocarpa margaritifera,solitary,40,3.6888795,Monniot (1973)
+,,Dendrodoa aggregata,solitary,47,3.8501476,Nishikawa (1991)
+,,Dendrodoa grossularia,solitary,25,3.2188758,Berrill (1950)
+,,Distomus variolosus,colonial,10,2.3025851,Millar (1970)
+,,Eusynstyela latericius,colonial,7,1.9459101,"Tokioka (1967), Kott (1985)"
+,,Eusynstyela misakiensis,colonial,7,1.9459101,Watanabe and Tokioka (1972)
+,,Eusynstyela tincta,colonial,9,2.1972246,Van Name (1945)
+,,Polyandrocarpa zorritensis,colonial,20,2.9957323,Van Name (1945)
+,,Polycarpa aurata,solitary,100,4.6051702,Kott (1985)
+,,Polycarpa cryptocarpa kroboja,solitary,98,4.5849675,Nishikawa (1991)
+,,Polycarpa mamillaris,solitary,75,4.3174881,Vazques et al. (1995)
+,,Polycarpa pomaria,solitary,70,4.2484952,Brunetti and Mastrototaro (2017)
+,,Polycarpa sp.,solitary,—,—,—
+,,Stolonica socialis,colonial,15,2.7080502,Berrill (1948)
+,,Styela canopus,solitary,30,3.4011974,Nishikawa (1995)
+,,Styela clava,solitary,50,3.9120230,Nishikawa (1991)
+,,Styela plicata,solitary,82,4.4067192,Nishikawa (1991)
+,,Styela sp.,solitary,40,3.6888795,present study
+,,Symplegma systematica,colonial,4,1.3862944,Nishikawa (1984)
+,,Syncarpa composita,colonial,20,2.9957323,Hasegawa and Kajihara (2019)

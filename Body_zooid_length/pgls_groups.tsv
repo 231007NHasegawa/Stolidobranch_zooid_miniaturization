@@ -1,0 +1,14 @@
+kind	name	selector	value	expected_n	expected_status
+exclude	Full_OTUs	none		0	
+exclude	Exclude_N20	clade	Botrylloides_diegensis;Stolonica_socialis	10	1
+exclude	Exclude_N36	clade	Botrylloides_diegensis;Symplegma_systematica	5	1
+exclude	Exclude_N25	clade	Distomus_variolosus;Eusynstyela_tincta	5	1
+exclude	Exclude_Aplousobranchia	clade	Aplidium_pliciferum;Clavelina_lepadiformis	3	1
+exclude	Exclude_Polyandrocarpa	taxa	Polyandrocarpa_zorritensis	1	1
+exclude	Exclude_Syncarpa	taxa	Syncarpa_composita	1	1
+exclude	Exclude_all_colonials_outside_N20	colonial_outside_clade	Botrylloides_diegensis;Stolonica_socialis	5	1
+describe	Solitary	status	0	26	0
+describe	Colonial	status	1	15	1
+describe	Styelines	family_status	Styelidae;0	13	0
+describe	Botryllines	taxa	Botrylloides_diegensis;Botrylloides_sp;Botrylloides_violaceus;Botryllus_schlosseri	4	1
+describe	Polystyelines	family_status_minus_group	Styelidae;1;Botryllines	8	1
